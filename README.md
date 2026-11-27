@@ -64,4 +64,4 @@ To demonstrate practical skills in data cleaning, exploratory data analysis, dat
 
 ## 👨‍💻 Author
 
-**Himanshu Kashyap**
+**Vidhi Gupta**
